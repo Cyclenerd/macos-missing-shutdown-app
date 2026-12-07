@@ -33,6 +33,6 @@ jobs:
     # Release, upload files
     # https://github.com/softprops/action-gh-release
     - name: Release zip archive with app
-      uses: softprops/action-gh-release@v3.0.4
+      uses: softprops/action-gh-release@v3.0.5
       with:
         files: Shutdown.zip
